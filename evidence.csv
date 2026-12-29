@@ -1,0 +1,11 @@
+id,supplier,what_we_found
+E03,MailPatrika,The certificate that was sent ended on 31 March 2025.
+E01,Ghar Helpdesk,"Photo from the support floor: six people use one login, ""ghar.night"". No second step."
+E04,CamVaani,"Our own log shows sign-ins to the recorders with the account ""installer"" from four different cities in one week."
+E05,RosterMitra,"Their help page says: ""Leave reasons are stored as plain text so that managers can search them."""
+E02,Sandesh SMS,"Contract, page 9: ""Message records are kept for 24 months after the end of the contract."""
+E07,AuditKosh,Salary files are sent by mail with the password in the next mail.
+E06,CloudKuteer,"Mail from their engineer: ""We have never needed a restore, so we have not tried one."""
+E08,Payrekha,"Independent report dated 2 September 2026, no major findings."
+E10,TyreSathi,They have no access to our systems. They write bus numbers on paper.
+E09,CloudKuteer,Independent report dated 14 May 2026. One finding: old admin accounts are not removed.

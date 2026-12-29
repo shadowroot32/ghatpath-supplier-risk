@@ -1,0 +1,81 @@
+supplier,question_no,question,answer,status,evidence_id,note
+Sandesh SMS,1,Second step for all staff who can reach our data,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Sandesh SMS,2,Data is encrypted when stored,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Sandesh SMS,3,Yearly check by an independent party,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Sandesh SMS,4,Backups are restored as a test each year,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Sandesh SMS,5,We are told about an incident within 24 hours,yes,wrong,Contract 4.2,"Contract clause 4.2 states notification 'normally within seven working days', contradicting 24-hour claim."
+Sandesh SMS,6,Our data is deleted within 30 days after the contract ends,yes,wrong,E02; Contract 7.3,"Contract page 9 (clause 7.3) keeps message records for 24 months after contract end, contradicting 30-day deletion."
+Sandesh SMS,7,Only named people can reach our data,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Sandesh SMS,8,Other companies that process our data are listed,no,no,,Supplier answered no.
+Payrekha,1,Second step for all staff who can reach our data,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Payrekha,2,Data is encrypted when stored,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Payrekha,3,Yearly check by an independent party,yes,confirmed,E08,"Valid independent report dated 2 September 2026 (< 12 months old), no major findings."
+Payrekha,4,Backups are restored as a test each year,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Payrekha,5,We are told about an incident within 24 hours,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Payrekha,6,Our data is deleted within 30 days after the contract ends,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Payrekha,7,Only named people can reach our data,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Payrekha,8,Other companies that process our data are listed,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+CamVaani,1,Second step for all staff who can reach our data,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+CamVaani,2,Data is encrypted when stored,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+CamVaani,3,Yearly check by an independent party,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+CamVaani,4,Backups are restored as a test each year,no,no,,Supplier answered no.
+CamVaani,5,We are told about an incident within 24 hours,no,no,,Supplier answered no.
+CamVaani,6,Our data is deleted within 30 days after the contract ends,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+CamVaani,7,Only named people can reach our data,yes,wrong,E04,Logs show generic 'installer' account signing in from four different cities in one week.
+CamVaani,8,Other companies that process our data are listed,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+RosterMitra,1,Second step for all staff who can reach our data,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+RosterMitra,2,Data is encrypted when stored,yes,wrong,E05,Help page admits leave reasons (sensitive staff data) are stored as plain text.
+RosterMitra,3,Yearly check by an independent party,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+RosterMitra,4,Backups are restored as a test each year,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+RosterMitra,5,We are told about an incident within 24 hours,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+RosterMitra,6,Our data is deleted within 30 days after the contract ends,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+RosterMitra,7,Only named people can reach our data,no,no,,Supplier answered no.
+RosterMitra,8,Other companies that process our data are listed,no,no,,Supplier answered no.
+Ghar Helpdesk,1,Second step for all staff who can reach our data,yes,wrong,E01,Photo from support floor confirms no second step (MFA) on shared login 'ghar.night'.
+Ghar Helpdesk,2,Data is encrypted when stored,no,no,,Supplier answered no.
+Ghar Helpdesk,3,Yearly check by an independent party,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Ghar Helpdesk,4,Backups are restored as a test each year,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Ghar Helpdesk,5,We are told about an incident within 24 hours,no,no,,Supplier answered no.
+Ghar Helpdesk,6,Our data is deleted within 30 days after the contract ends,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+Ghar Helpdesk,7,Only named people can reach our data,yes,wrong,E01,Six agents share one unnamed login ('ghar.night'); contradicts 'only named people'.
+Ghar Helpdesk,8,Other companies that process our data are listed,no,no,,Supplier answered no.
+TyreSathi,1,Second step for all staff who can reach our data,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+TyreSathi,2,Data is encrypted when stored,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+TyreSathi,3,Yearly check by an independent party,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+TyreSathi,4,Backups are restored as a test each year,no,no,,Supplier answered no.
+TyreSathi,5,We are told about an incident within 24 hours,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+TyreSathi,6,Our data is deleted within 30 days after the contract ends,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+TyreSathi,7,Only named people can reach our data,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+TyreSathi,8,Other companies that process our data are listed,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+CloudKuteer,1,Second step for all staff who can reach our data,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+CloudKuteer,2,Data is encrypted when stored,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+CloudKuteer,3,Yearly check by an independent party,yes,confirmed,E09,"Valid independent report dated 14 May 2026 (< 12 months old), though it flagged unremoved old admin accounts."
+CloudKuteer,4,Backups are restored as a test each year,yes,wrong,E06,Engineer email admits they have never tried a backup restore.
+CloudKuteer,5,We are told about an incident within 24 hours,no,no,,Supplier answered no.
+CloudKuteer,6,Our data is deleted within 30 days after the contract ends,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+CloudKuteer,7,Only named people can reach our data,yes,claimed,E09,Independent report (14 May 2026) flagged that old admin accounts are not removed; access hygiene must be remediated.
+CloudKuteer,8,Other companies that process our data are listed,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+PrintWala,1,Second step for all staff who can reach our data,no,no,,Supplier answered no.
+PrintWala,2,Data is encrypted when stored,no,no,,Supplier answered no.
+PrintWala,3,Yearly check by an independent party,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+PrintWala,4,Backups are restored as a test each year,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+PrintWala,5,We are told about an incident within 24 hours,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+PrintWala,6,Our data is deleted within 30 days after the contract ends,no,no,,Supplier answered no.
+PrintWala,7,Only named people can reach our data,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+PrintWala,8,Other companies that process our data are listed,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+MailPatrika,1,Second step for all staff who can reach our data,no,no,,Supplier answered no.
+MailPatrika,2,Data is encrypted when stored,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+MailPatrika,3,Yearly check by an independent party,yes,claimed,E03,"Certificate expired 31 March 2025 (> 12 months before 30 Nov 2026); per review_rules.md, not valid evidence."
+MailPatrika,4,Backups are restored as a test each year,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+MailPatrika,5,We are told about an incident within 24 hours,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+MailPatrika,6,Our data is deleted within 30 days after the contract ends,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+MailPatrika,7,Only named people can reach our data,no,no,,Supplier answered no.
+MailPatrika,8,Other companies that process our data are listed,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+AuditKosh,1,Second step for all staff who can reach our data,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+AuditKosh,2,Data is encrypted when stored,yes,claimed,E07,No storage encryption evidence; E07 shows insecure transfer (salary files emailed with password in the next email).
+AuditKosh,3,Yearly check by an independent party,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+AuditKosh,4,Backups are restored as a test each year,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+AuditKosh,5,We are told about an incident within 24 hours,no,no,,Supplier answered no.
+AuditKosh,6,Our data is deleted within 30 days after the contract ends,no,no,,Supplier answered no.
+AuditKosh,7,Only named people can reach our data,yes,claimed,,Self-declared yes; no independent evidence collected yet.
+AuditKosh,8,Other companies that process our data are listed,yes,claimed,,Self-declared yes; no independent evidence collected yet.

@@ -1,0 +1,9 @@
+id,measure,helps_with,lowers_chance_pct,cost_first_year_inr,weeks,standalone_eal_reduction_inr,standalone_roi,selected_in_budget,reason
+F1,Own login and second step for each helpdesk agent,R2,70,180000,4,141377,0.79,no,"Excluded from Year 1 budget cap: overlaps R2 with F6 (which also covers R6); F2+F3+F4+F5+F6 saves Rs 22,011 more EAL. Enforce F1 contractually with Ghar Helpdesk."
+F2,"Restore test with CloudKuteer, twice a year",R3,60,350000,6,325707,0.93,yes,"Selected in optimal Rs 12,00,000 portfolio (maximises total EAL reduction)."
+F3,"Separate network for recorders, remote access only when asked",R5,80,420000,8,173917,0.41,yes,"Selected in optimal Rs 12,00,000 portfolio (maximises total EAL reduction)."
+F4,Safe file sharing for audit and salary files,R4,75,90000,3,43198,0.48,yes,"Selected in optimal Rs 12,00,000 portfolio (maximises total EAL reduction)."
+F5,Shorter storage of message records (contract change),R1,50,60000,12,113456,1.89,yes,"Selected in optimal Rs 12,00,000 portfolio (maximises total EAL reduction)."
+F6,Second step for the Booking Console,R2 R6,60,240000,6,163388,0.68,yes,"Selected in optimal Rs 12,00,000 portfolio (maximises total EAL reduction)."
+F7,New security monitoring product,R1 R2 R3 R4 R5 R6,10,2400000,20,131706,0.05,no,"Excluded: costs Rs 24,00,000 (2x total budget) with lowest ROI (0.05x) and only 10% reduction."
+F8,Yearly supplier review,R1 R5,15,150000,5,66646,0.44,no,"Excluded due to Rs 12,00,000 budget ceiling (lower standalone ROI than selected controls); execute internally by Security Lead."

@@ -1,0 +1,11 @@
+supplier,service,our_data,records,yearly_cost_inr,access,we_can_work_without_it_for_a_day,level,reason
+CloudKuteer,Hosting of the booking system,everything,1250000,3600000,full,no,A,"Level A: full system access; 1,250,000 records (>500,000); cannot work a day without it."
+Sandesh SMS,Sends ticket messages,"names, phone numbers, seats",910000,640000,API,partly,A,"Level A: 910,000 records (>500,000)."
+Payrekha,Takes card and UPI payments,payment references,780000,2900000,API,no,A,"Level A: 780,000 records (>500,000); cannot work a day without it."
+MailPatrika,Marketing mail,"names, mail addresses",240000,190000,API,yes,B,"Level B: handles personal/sensitive data (names, mail addresses) and has system access (API)."
+Ghar Helpdesk,Night support calls,"names, phone numbers, complaints",86000,880000,login to Booking Console,yes,B,"Level B: handles personal/sensitive data (names, phone numbers, complaints) and has system access (login to Booking Console)."
+AuditKosh,Yearly accounts audit,salary and finance files,640,700000,files by mail,yes,B,Level B: handles personal/sensitive data (salary and finance files) and has system access (files by mail).
+RosterMitra,Driver rosters,"names, licence numbers, leave reasons",310,260000,login,partly,B,"Level B: handles personal/sensitive data (names, licence numbers, leave reasons) and has system access (login)."
+CamVaani,CCTV storage for depots,video of staff and passengers,0,420000,remote access to recorders,yes,B,Level B: handles personal/sensitive data (video of staff and passengers) and has system access (remote access to recorders).
+TyreSathi,Tyre service,bus numbers,0,5400000,none,yes,C,Level C: no personal data (bus numbers) and no system access; can work without it for a day.
+PrintWala,Tickets and posters,none,0,310000,none,yes,C,Level C: no personal data (none) and no system access; can work without it for a day.

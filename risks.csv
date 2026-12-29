@@ -1,0 +1,7 @@
+id,what_could_happen,chance_in_a_year,loss_low_inr,loss_high_inr
+R1,Sandesh SMS loses our message records,0.12,600000,4200000
+R2,Somebody uses the shared login of Ghar Helpdesk,0.35,150000,1400000
+R3,The booking system is away for two days and the backup does not work,0.08,2500000,14000000
+R4,Salary files are sent to the wrong person,0.25,50000,600000
+R5,A recorder of CamVaani is used to reach the depot network,0.1,400000,6000000
+R6,A password from the marketing mail is used in the Booking Console,0.2,80000,900000

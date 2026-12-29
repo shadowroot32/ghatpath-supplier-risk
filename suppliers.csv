@@ -1,0 +1,11 @@
+supplier,service,our_data,records,yearly_cost_inr,access,we_can_work_without_it_for_a_day
+Sandesh SMS,Sends ticket messages,"names, phone numbers, seats",910000,640000,API,partly
+Payrekha,Takes card and UPI payments,payment references,780000,2900000,API,no
+CamVaani,CCTV storage for depots,video of staff and passengers,0,420000,remote access to recorders,yes
+RosterMitra,Driver rosters,"names, licence numbers, leave reasons",310,260000,login,partly
+Ghar Helpdesk,Night support calls,"names, phone numbers, complaints",86000,880000,login to Booking Console,yes
+TyreSathi,Tyre service,bus numbers,0,5400000,none,yes
+CloudKuteer,Hosting of the booking system,everything,1250000,3600000,full,no
+PrintWala,Tickets and posters,none,0,310000,none,yes
+MailPatrika,Marketing mail,"names, mail addresses",240000,190000,API,yes
+AuditKosh,Yearly accounts audit,salary and finance files,640,700000,files by mail,yes

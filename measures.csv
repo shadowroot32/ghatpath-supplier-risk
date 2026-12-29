@@ -1,0 +1,9 @@
+id,measure,helps_with,lowers_the_chance_by_pct,cost_first_year_inr,weeks
+F1,Own login and second step for each helpdesk agent,R2,70,180000,4
+F2,"Restore test with CloudKuteer, twice a year",R3,60,350000,6
+F3,"Separate network for recorders, remote access only when asked",R5,80,420000,8
+F4,Safe file sharing for audit and salary files,R4,75,90000,3
+F5,Shorter storage of message records (contract change),R1,50,60000,12
+F6,Second step for the Booking Console,R2 R6,60,240000,6
+F7,New security monitoring product,R1 R2 R3 R4 R5 R6,10,2400000,20
+F8,Yearly supplier review,R1 R5,15,150000,5
